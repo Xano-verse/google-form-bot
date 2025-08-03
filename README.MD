@@ -16,3 +16,12 @@ npm install puppeteer
 ```node
 node bot.js
 ```
+
+---
+
+Puppeteer works with CSS selectors and performs actions on them (clicking or typing an answer).
+
+To get a selector, open your browser console and use the "Pick an element from the page" tool to select the element and in the HTML pane right click it. There will be a "Copy CSS Selector" option under the "Copy" option.
+
+The CSS selectors go in fields like `await page.$$('')` or `await page.click('')` for example. Make sure you select the CSS elements that have the click or input jsaction as a property.
+
